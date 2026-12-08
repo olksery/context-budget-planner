@@ -1,0 +1,17 @@
+{
+  "name": "context-budget-planner",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Token budget planner for context windows.",
+  "author": "olksery",
+  "license": "MIT",
+  "bin": {
+    "budget": "./src/cli.ts"
+  },
+  "scripts": {
+    "plan": "node --experimental-strip-types src/cli.ts plan.ini --window 8192",
+    "test": "node --test --experimental-strip-types",
+    "check": "node --experimental-strip-types --check src/cli.ts && node --experimental-strip-types --check src/planner.ts"
+  }
+}
